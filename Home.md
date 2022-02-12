@@ -1,5 +1,3 @@
-Welcome to the MQTTnetApp wiki!
-
 # Starting on macOS
 
 1. Extract the ZIP archive.
